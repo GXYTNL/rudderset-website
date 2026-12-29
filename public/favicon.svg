@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+<defs>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#078CF7"/>
+    <stop offset="52%" stop-color="#0879EE"/>
+    <stop offset="100%" stop-color="#0057D8"/>
+  </linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#36D7EC"/>
+    <stop offset="100%" stop-color="#19C1E4"/>
+  </linearGradient>
+  <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0A83F3"/>
+    <stop offset="100%" stop-color="#0649B9"/>
+  </linearGradient>
+</defs>
+
+<rect width="64" height="64" rx="14" fill="url(#tile)"/>
+<g transform="translate(8.7 15.5) scale(.39)">
+ <g>
+ <path d="M17 2
+H68
+C86 2 101 15 101 32
+C101 41 96 47 87 52
+L111 77
+Q114 81 109 81
+H91
+Q86 81 82 77
+L62 56
+Q59 53 63 50
+L78 38
+C82 35 80 30 74 30
+H31
+Q27 30 24 26
+L15 7
+Q13 2 17 2 Z" fill="#FFFFFF"/>
+ <path d="M78 31
+C75 30 71 30 66 31
+C43 35 22 49 11 67
+L3 79
+Q1 82 6 82
+H28
+Q32 82 34 78
+C45 58 59 47 77 38
+C82 35 82 32 78 31 Z" fill="#49DDF1"/>
+</g>
+</g>
+</svg>
