@@ -1,6 +1,5 @@
 import { GITHUB_REPO } from '../data'
 import type { Lang } from '../prefs'
-import { Mark } from './Mark'
 
 export function Thanks({ lang }: { lang: Lang }) {
   const zh = lang === 'zh'
@@ -13,7 +12,7 @@ export function Thanks({ lang }: { lang: Lang }) {
             ↗
           </span>
           <span className="thanks-avatar">
-            <Mark size={42} />
+            <img src="/gxytnl-avatar.jpg" alt="GXYTNL" width={72} height={72} />
           </span>
           <span className="thanks-copy">
             <strong>GXYTNL / Rudderset</strong>
