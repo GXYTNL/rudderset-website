@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { GALLERY } from '../data'
 import { t } from '../i18n'
 import type { Lang } from '../prefs'
@@ -10,6 +10,23 @@ export function Gallery({ lang }: { lang: Lang }) {
   const [homeTheme, setHomeTheme] = useState<'light' | 'dark'>('light')
   const current = GALLERY.find((item) => item.id === tab) ?? GALLERY[0]
   const src = current.id === 'home' ? (homeTheme === 'light' ? current.light : current.dark) : current.light
+
+  useEffect(() => {
+    const urls = [...new Set<string>(GALLERY.flatMap((item) => [item.dark, item.light]))]
+    const preloaded = urls.map((url) => {
+      const image = new Image()
+      image.decoding = 'async'
+      image.src = url
+      void image.decode().catch(() => {
+        // The visible image can still load normally if preloading fails.
+      })
+      return image
+    })
+
+    return () => {
+      preloaded.length = 0
+    }
+  }, [])
 
   return (
     <section id="gallery" className="section">
